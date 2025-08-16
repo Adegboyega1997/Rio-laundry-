@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rio Adegboyega Laundry | Pickup & Delivery Laundry Service in Ife, Osun-State.</title>
+  <meta name="description" content="Rio Adegboyega Laundry offers fast, affordable washing, dry cleaning, ironing, stain removal, and same‑day pickup & delivery across Lagos. Book online or via WhatsApp." />
+  <meta name="theme-color" content="#10b981" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧺</text></svg>">  <!-- Open Graph / Twitter -->  <meta property="og:title" content="SparkleFresh Laundry | Lagos" />
+  <meta property="og:description" content="Pickup & delivery laundry. Washing, dry cleaning, ironing. Same‑day options. Book now!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop" />  <style>
+    :root{
+      --bg:#0b1220; --text:#e5eef9; --muted:#9fb3c8; --brand:#10b981; --brand-2:#34d399; --card:#0f1a2e; --ring: rgba(52,211,153,.45); --radius:18px; --shadow:0 12px 30px rgba(0,0,0,.35)
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:
+      radial-gradient(900px 600px at 90% -10%, rgba(16,185,129,.18), transparent 60%),
+      radial-gradient(800px 400px at -10% 0%, rgba(52,211,153,.14), transparent 60%),
+      var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1140px,92%);margin-inline:auto}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));border:1px solid rgba(148,163,184,.18);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(11,18,32,.85), rgba(11,18,32,.55) 60%, transparent);backdrop-filter: blur(12px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.3px}
+    .logo{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 8px 18px rgba(16,185,129,.35)}
+    .nav-links{display:flex;gap:18px;font-weight:600}
+    .btn{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(148,163,184,.25);padding:10px 14px;border-radius:12px;transition:.2s;background:rgba(148,163,184,.06)}
+    .btn:hover{transform:translateY(-1px);border-color:rgba(148,163,184,.45)}
+    .btn.primary{border-color:transparent;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#052b1c;box-shadow:0 10px 22px rgba(16,185,129,.28)}
+
+    /* Hero */
+    .hero{padding:64px 0 34px;display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+    .hero h1{font-size:clamp(28px,3.6vw,48px);line-height:1.1;margin:0 0 10px;font-weight:900}
+    .hero p{color:var(--muted);margin:0 0 20px}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.3);color:#7fffd4;font-size:14px;margin-bottom:12px}
+    .hero-visual{aspect-ratio:4/3;overflow:hidden;position:relative}
+    .hero-visual img{width:100%;height:100%;object-fit:cover;opacity:.92}
+
+    .section{padding:54px 0}
+    .section h2{font-size:clamp(22px,3vw,34px);margin:0 0 8px}
+    .lead{color:var(--muted);margin:0 0 22px}
+
+    /* Grids */
+    .grid{display:grid;gap:18px}
+    .grid.services{grid-template-columns:repeat(3,1fr)}
+    .service{padding:18px}
+    .service h3{margin:10px 0 6px}
+    .service p{margin:0;color:var(--muted)}
+
+    .grid.columns-2{grid-template-columns:1fr 1fr}
+    .grid.columns-3{grid-template-columns:repeat(3,1fr)}
+
+    /* Table */
+    table{width:100%;border-collapse:separate;border-spacing:0}
+    th,td{padding:12px 14px;border-bottom:1px solid rgba(148,163,184,.18)}
+    th{text-align:left}
+    tr:last-child td{border-bottom:none}
+
+    /* Forms */
+    form{display:grid;gap:12px}
+    input,select,textarea{background:#0c1830;border:1px solid rgba(148,163,184,.25);color:var(--text);padding:12px 14px;border-radius:12px}
+    textarea{min-height:120px;resize:vertical}
+    input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 4px var(--ring);border-color:transparent}
+
+    /* Steps */
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .step{padding:16px}
+
+    /* FAQ */
+    details{background:rgba(148,163,184,.06);border:1px solid rgba(148,163,184,.2);border-radius:14px;padding:12px 14px}
+    summary{cursor:pointer;font-weight:700}
+
+    footer{padding:36px 0;color:#9fb3c8}
+    .footer-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr}
+      .grid.services,.grid.columns-3,.steps{grid-template-columns:1fr 1fr}
+      .nav-links{display:none}
+    }
+    @media (max-width: 640px){
+      .grid.services,.grid.columns-3,.grid.columns-2,.steps{grid-template-columns:1fr}
+      .hero{padding-top:36px}
+    }
+  </style>  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Laundromat",
+    "name": "Rio Adegboyega Laundry",
+    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://example.com/Rio Adegboyega laundry",
+    "telephone": "+2349139145433",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Moomlight close, opp. Aganhun police station, Ife",
+      "addressLocality": "Osun ",
+      "addressRegion": "OS",
+      "postalCode": "100001",
+      "addressCountry": "NG"
+    },
+    "priceRange": "₦₦",
+    "openingHours": ["Mo-Sa 08:00-19:00", "Su 2:00-18:00"],
+    "areaServed": ["Moonliggt close, Opp. Aganhun, Ile-Ife, Osun-State."],
+    "sameAs": ["https://instagram.com/Iam_tayelolurioadegboyega"]
+  }
+  </script></head>
+<body>
+  <!-- Top Bar Promo -->
+  <div class="container" style="padding:10px 0">
+    <div class="card" style="padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div style="display:flex;align-items:center;gap:10px"><span class="badge">New</span> <strong>First‑time customer?</strong> Get <strong>10% off</strong> with code <strong>SPARKLE10</strong>.</div>
+      <a class="btn primary" href="#booking">Book Pickup</a>
+    </div>
+  </div>  <!-- Header / Nav -->  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 3h12l2 4v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7l2-4zm2 6a4 4 0 1 0 8 0h2a6 6 0 1 1-12 0h2z"/>
+          </svg>
+        </span>
+        <span>Rio Adegboyega <span style="opacity:.7">Laundry</span></span>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#how">How it Works</a>
+        <a href="#areas">Areas</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex;gap:10px">
+        <a class="btn" href="tel:+2349139145433">Call</a>
+        <a class="btn primary" href="https://wa.me/2349139145433" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>  <!-- Hero -->  <section class="hero container">
+    <div>
+      <span class="badge">Pickup & Delivery • Ife, Osun-State</span>
+      <h1>Laundry done right — fast, fresh, and affordable.</h1>
+      <p>We handle washing, dry cleaning, ironing and stain removal with hotel‑grade care. Same‑day and next‑day options available. Schedule a pickup in seconds.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+        <a class="btn primary" href="#booking">Schedule Pickup</a>
+        <a class="btn" href="#pricing">See Prices</a>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;color:#a7ffdf">
+        <span>✓ Same‑day available</span>
+        <span>✓ Eco‑friendly detergents</span>
+        <span>✓ SMS/WhatsApp updates</span>
+      </div>
+    </div>
+    <div class="card hero-visual">
+      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop" alt="Freshly folded laundry in a basket" />
+    </div>
+  </section>  <!-- Services -->  <section id="services" class="section container">
+    <h2>Our Services</h2>
+    <p class="lead">Convenient care for your clothes and household fabrics.</p>
+    <div class="grid services">
+      <article class="card service">
+        <div class="badge" style="width:max-content">Washing & Folding</div>
+        <h3>Everyday Laundry</h3>
+        <p>Sorted by color and fabric, washed at optimal temps, tumble/air dried, and folded neatly.</p>
+      </article>
+      <article class="card service">
+        <div class="badge" style="width:max-content">Dry Cleaning</div>
+        <h3>Delicates & Suits</h3>
+        <p>Gentle solvent care for suits, gowns, agbada, and embellished or lined garments.</p>
+      </article>
+      <article class="card service">
+        <div class="badge" style="width:max-content">Ironing</div>
+        <h3>Pressing Service</h3>
+        <p>Crisp, professional finishing with steam irons and protective covers to avoid shine.</p>
+      </article>
+      <article class="card service">
+        <div class="badge" style="width:max-content">Stain Care</div>
+        <h3>Spot & Odor Removal</h3>
+        <p>Treatment for oils, wine, ink, collar/cuff soil, and mildew using fabric‑safe agents.</p>
+      </article>
+      <article class="card service">
+        <div class="badge" style="width:max-content">Household</div>
+        <h3>Duvets & Curtains</h3>
+        <p>Bulky items cleaned carefully and dried thoroughly to maintain freshness and loft.</p>
+      </article>
+      <article class="card service">
+        <div class="badge" style="width:max-content">Pickup & Delivery</div>
+        <h3>Door‑to‑Door</h3>
+        <p>Reliable riders for same‑day pickup. Real‑time updates and flexible delivery windows.</p>
+      </article>
+    </div>
+  </section>  <!-- Pricing -->  <section id="pricing" class="section container">
+    <h2>Pricing (₦)</h2>
+    <p class="lead">Transparent rates. Volume discounts apply automatically at checkout.</p>
+    <div class="card" style="overflow:auto">
+      <table aria-label="Laundry price list">
+        <thead>
+          <tr><th>Item</th><th>Wash & Fold</th><th>Iron Only</th><th>Dry Clean</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Shirt / Top</td><td>200</td><td>200</td><td>600</td></tr>
+          <tr><td>Trousers / Jeans</td><td>300</td><td>300</td><td>800</td></tr>
+          <tr><td>Native (Agbada/Kaftan)</td><td>1000</td><td>800</td><td>1,500</td></tr>
+          <tr><td>Suit (2‑piece)</td><td>-</td><td>600</td><td>2000</td></tr>
+          <tr><td>Dress (Casual)</td><td>300</td><td>400</td><td>800</td></tr>
+          <tr><td>Duvet (Single)</td><td>1500</td><td>-</td><td>—</td></tr>
+          <tr><td>Curtains/Decoration (per panel)</td><td>800/1000</td><td>-</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:10px">Pickup & Delivery: <strong>₦800–₦1,200</strong> (distance‑based). Same‑day rush fee: <strong>+20%</strong>.</p>
+  </section>  <!-- Estimator -->  <section class="section container" id="estimator">
+    <h2>Quick Cost Estimator</h2>
+    <p class="lead">Select items and quantities to get an instant estimate.</p>
+    <div class="grid columns-2">
+      <form class="card" id="calcForm" style="padding:16px">
+        <div style="display:grid;grid-template-columns:1fr 120px;gap:10px;align-items:end">
+          <label>Shirts / Tops <input type="number" min="0" value="0" name="shirts" /></label>
+          <select name="shirts_service"><option value="wash" selected>Wash & Fold</option><option value="iron">Iron Only</option><option value="dry">Dry Clean</option></select>
+          <label>Trousers / Jeans <input type="number" min="0" value="0" name="trousers" /></label>
+          <select name="trousers_service"><option value="wash" selected>Wash & Fold</option><option value="iron">Iron Only</option><option value="dry">Dry Clean</option></select>
+          <label>Native Wear <input type="number" min="0" value="0" name="native" /></label>
+          <select name="native_service"><option value="wash">Wash & Fold</option><option value="iron">Iron Only</option><option value="dry" selected>Dry Clean</option></select>
+          <label>Suits (2‑piece) <input type="number" min="0" value="0" name="suits" /></label>
+          <select name="suits_service"><option value="iron">Iron Only</option><option value="dry" selected>Dry Clean</option></select>
+          <label>Dresses <input type="number" min="0" value="0" name="dresses" /></label>
+          <select name="dresses_service"><option value="wash" selected>Wash & Fold</option><option value="iron">Iron Only</option><option value="dry">Dry Clean</option></select>
+          <label>Duvets <input type="number" min="0" value="0" name="duvets" /></label>
+          <select name="duvets_service"><option value="wash" selected>Wash & Fold</option></select>
+          <label>Curtains (panels) <input type="number" min="0" value="0" name="curtains" /></label>
+          <select name="curtains_service"><option value="wash" selected>Wash & Fold</option></select>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+          <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="rush"/> Same‑day ( +20% )</label>
+          <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="delivery" checked/> Pickup & Delivery</label>
+          <select name="distance">
+            <option value="800">0–3 km (₦800)</option>
+            <option value="1200" selected>3–7 km (₦1,200)</option>
+            <option value="2000">7–15 km (₦2,000)</option>
+          </select>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn primary" type="button" onclick="calcTotal()">Calculate</button>
+          <button class="btn" type="reset" onclick="resetEstimate()">Reset</button>
+        </div>
+      </form>
+      <div class="card" style="padding:16px">
+        <h3 style="margin-top:0">Estimated Total</h3>
+        <div id="estimateOut" style="font-size:28px;font-weight:900">₦0</div>
+        <p class="lead">This is an estimate. Final quote shared after inspection and item count.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn primary" href="#booking">Proceed to Booking</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://wa.me/2349139145433?text=Hello%20SparkleFresh!%20I'd%20like%20a%20quote%20for%20laundry.">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- How it Works -->  <section id="how" class="section container">
+    <h2>How it Works</h2>
+    <p class="lead">Four simple steps to fresh clothes.</p>
+    <div class="steps">
+      <div class="card step"><strong>1) Schedule</strong><br/>Book pickup online or via WhatsApp. Choose rush or standard.</div>
+      <div class="card step"><strong>2) Pickup</strong><br/>Our rider arrives within your selected window. Items are tagged.</div>
+      <div class="card step"><strong>3) Clean</strong><br/>We sort, treat stains, and clean per fabric care label.</div>
+      <div class="card step"><strong>4) Deliver</strong><br/>We press, fold, and deliver to your doorstep. Easy!</div>
+    </div>
+  </section>  <!-- Booking -->  <section id="booking" class="section container">
+    <h2>Book a Pickup</h2>
+    <p class="lead">We’ll confirm on WhatsApp and send a rider to your address.</p>
+    <div class="grid columns-2">
+      <form class="card" id="bookingForm" onsubmit="sendBooking(event)" style="padding:16px">
+        <label>Full Name<input required name="name" placeholder="Your name" /></label>
+        <label>Phone (WhatsApp preferred)<input required name="phone" type="tel" placeholder="0803 123 4567" /></label>
+        <label>Email (optional)<input name="email" type="email" placeholder="you@email.com" /></label>
+        <div class="grid columns-2" style="gap:10px">
+          <label>Pickup Date<input required name="date" type="date" /></label>
+          <label>Time Window<select name="time" required>
+            <option value="9–11am">9–11am</option>
+            <option value="11am–1pm">11am–1pm</option>
+            <option value="1–3pm">1–3pm</option>
+            <option value="3–5pm">3–5pm</option>
+            <option value="5–7pm">5–7pm</option>
+          </select></label>
+        </div>
+        <label>Pickup Address<textarea required name="address" placeholder="Street, area, nearest landmark"></textarea></label>
+        <label>Services Needed<select name="service" required>
+          <option>Wash & Fold</option><option>Dry Cleaning</option><option>Ironing</option><option>Mixed</option>
+        </select></label>
+        <label>Notes (optional)<textarea name="notes" placeholder="Any stains? Fabric preferences? Gate code?"></textarea></label>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn primary" type="submit">Submit Booking</button>
+          <button class="btn" type="reset">Clear</button>
+        </div>
+      </form>
+      <div class="card" style="padding:16px">
+        <h3 style="margin-top:0">Contact & Hours</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;color:var(--muted)">
+          <li><strong>Phone/WhatsApp:</strong> <a href="https://wa.me/2349139145433" target="_blank" rel="noopener">+234 913 914 5433</a></li>
+          <li><strong>Email:</strong> <a href="mailto:sirrioadegboyega@gmail.com">sirrioadegboyega@gmail.com</a></li>
+          <li><strong>Address:</strong> Moonlight close, Aganhun Ile-Ife, Osun-State, Nigeria</li>
+          <li><strong>Hours:</strong> Mon–Sat 8:00–19:00, Sun 14:00–18:00</li>
+          <li><strong>Service Areas:</strong> Moonlight close, opp. Aganhub police station</li>
+        </ul>
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn primary" href="tel:+2349139145433">Call Now</a>
+          <a class="btn" href="https://wa.me/2349139145433?text=Hello%20SparkleFresh!%20I'd%20like%20to%20book%20a%20pickup." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- Areas -->  <section id="areas" class="section container">
+    <h2>Pickup & Delivery Areas</h2>
+    <p class="lead">We currently serve these Osun and her neighbors. Not on the list? Message us.</p>
+    <div class="grid columns-3">
+      <div class="card" style="padding:16px"><strong>Lagere - Opa Axis</strong><br/> Sabo · Fajuyi · Ilesha Garage · AOUTHC · Ifecity · Opa and Environment</div>
+      <div class="card" style="padding:16px"><strong>Aderemi - Ondo Road Axis</strong><br/> Mopa · Ondo Rd · Ita Osa</div>
+      <div class="card" style="padding:16px"><strong> Iremo- Ita Ibiye Axis</strong><br/> Ooni's palace · Ayegbaju · Ilode · Lokore · Oke Atan · Iloro · Aganhun · Safejo </div>
+    </div>
+  </section>  <!-- Testimonials -->  <section id="reviews" class="section container">
+    <h2>What Customers Say</h2>
+    <p class="lead">Real feedback from our Ife customers.</p>
+    <div class="grid columns-3">
+      <blockquote class="card" style="padding:14px"><p>“Same‑day pickup saved my event outfit. Perfectly pressed suit!”</p><div><strong>Mr.Kolawole A.</strong> · Abiri Ogudu Rd</div></blockquote>
+      <blockquote class="card" style="padding:14px"><p>“They removed a tough wine stain on my dress. Professional service.”</p><div><strong>Mrs.Grace Olatubosun.</strong> · Ifeki Opa</div></blockquote>
+      <blockquote class="card" style="padding:14px"><p>“Affordable and reliable. Love the WhatsApp updates.”</p><div><strong>Dayo </strong> · Iremo</div></blockquote>
+    </div>
+  </section>  <!-- FAQ -->  <section id="faq" class="section container">
+    <h2>Frequently Asked Questions</h2>
+    <div class="grid columns-2">
+      <details open><summary>How long does it take?</summary><p>Standard turnaround is 24–72 hours. Same‑day rush is available (+20%) if you book before 12:00.</p></details>
+      <details><summary>How do you calculate delivery fee?</summary><p>Distance‑based (₦800–₦2,000). We’ll confirm your exact fee after address verification.</p></details>
+      <details><summary>Do you separate colors and fabrics?</summary><p>Yes, we sort by color and fabric type. Delicates are bagged and handled gently.</p></details>
+      <details><summary>What about lost or damaged items?</summary><p>We follow strict tagging & tracking. In the rare case of damage, we assess and compensate per policy.</p></details>
+      <details><summary>Can I supply my own detergent?</summary><p>Yes. Mention it in the notes during booking and hand it to our rider at pickup.</p></details>
+      <details><summary>Do you serve offices or bulk orders?</summary><p>Yes, we offer corporate plans and weekly subscriptions. Contact us for custom pricing.</p></details>
+    </div>
+  </section>  <!-- Footer -->  <footer>
+    <div class="container footer-row">
+      <div>© <span id="year"></span> Rio Adegboyega Laundry — Osun- State, Nigeria</div>
+      <div style="display:flex;gap:12px">
+        <a href="#services">Services</a>
+        <span style="opacity:.4">•</span>
+        <a href="#pricing">Pricing</a>
+        <span style="opacity:.4">•</span>
+        <a href="#booking">Book</a>
+      </div>
+    </div>
+  </footer>  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Price map (₦)
+    const PRICE = {
+      wash:{shirts:500,trousers:700,native:1500,dresses:900,duvets:2500,curtains:1200,suits:0},
+      iron:{shirts:300,trousers:400,native:800,dresses:500,duvets:0,curtains:0,suits:800},
+      dry:{shirts:1200,trousers:1500,native:2500,dresses:2000,duvets:0,curtains:0,suits:3000}
+    };
+
+    function money(n){return '₦' + (Math.round(n).toLocaleString('en-NG'))}
+
+    function calcTotal(){
+      const f = document.getElementById('calcForm');
+      let total = 0;
+      const fields = ['shirts','trousers','native','suits','dresses','duvets','curtains'];
+      fields.forEach(k=>{
+        const qty = parseInt(f[k].value||0,10);
+        const svc = f[k+"_service"].value; // wash | iron | dry
+        if(!isNaN(qty) && qty>0){ total += (PRICE[svc][k]||0)*qty; }
+      });
+      if(f.rush.checked) total *= 1.2;
+      if(f.delivery.checked) total += parseInt(f.distance.value||0,10);
+      document.getElementById('estimateOut').textContent = money(total);
+      return total;
+    }
+    function resetEstimate(){ document.getElementById('estimateOut').textContent = '₦0'; }
+
+    // Booking -> WhatsApp prefill
+    function sendBooking(e){
+      e.preventDefault();
+      const d = new FormData(e.target);
+      const payload = {
+        name: d.get('name'), phone: d.get('phone'), email: d.get('email')||'-',
+        date: d.get('date'), time: d.get('time'), address: d.get('address'),
+        service: d.get('service'), notes: d.get('notes')||'-'
+      };
+      const msg = `Hello Rio Adegboyega Laundry!%0A%0ABooking Details:%0AName: ${encodeURIComponent(payload.name)}%0APhone: ${encodeURIComponent(payload.phone)}%0AEmail: ${encodeURIComponent(payload.email)}%0APickup: ${encodeURIComponent(payload.date)} ${encodeURIComponent(payload.time)}%0AAddress: ${encodeURIComponent(payload.address)}%0AService: ${encodeURIComponent(payload.service)}%0ANotes: ${encodeURIComponent(payload.notes)}%0A`;
+      const wa = `https://wa.me/2349139145433?text=${msg}`;
+      // Also mailto fallback
+      const subject = `Laundry Pickup — ${payload.name}`;
+      const body = decodeURIComponent(msg).replaceAll('%0A','\n');
+      if(confirm('Open WhatsApp to confirm your booking?')){
+        window.open(wa,'_blank');
+      } else {
+        window.location.href = `mailto:sirrioadegboyega@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      }
+    }
+  </script></body>
+</html>
+</head>
+<body>
+  <h1>
+    
+  </h1>
+</body>
+</html>
